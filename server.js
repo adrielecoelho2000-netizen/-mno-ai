@@ -25,7 +25,7 @@ app.post("/chat", async (req, res) => {
           "Authorization": `Bearer ${process.env.OPENAI_API_KEY}`
         },
         body: JSON.stringify({
-          model: "gpt-6.3-astra",
+          model: "gpt-6.2-sol",
           input: message
         })
       }
