@@ -1,1 +1,12 @@
-
+{
+  "name": "mno-ai",
+  "version": "1.0.0",
+  "description": "Servidor da MNO AI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
